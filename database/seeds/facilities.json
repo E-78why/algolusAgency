@@ -1,0 +1,6 @@
+[
+  { "name": "Main Library", "icon": "library", "open": true },
+  { "name": "Academic Gym", "icon": "gym", "open": true },
+  { "name": "Student Union Grill", "icon": "grill", "open": false },
+  { "name": "Aquatic Center", "icon": "pool", "open": true }
+]

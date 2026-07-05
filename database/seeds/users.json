@@ -1,0 +1,26 @@
+[
+    {
+        "fullName": "Jane Doe",
+        "email": "jane.doe@lumina.edu",
+        "studentId": "L-1001",
+        "password": "password123"
+    },
+    {
+        "fullName": "John Smith",
+        "email": "john.smith@lumina.edu",
+        "studentId": "L-1002",
+        "password": "password123"
+    },
+    {
+        "fullName": "Amara Okafor",
+        "email": "amara.okafor@lumina.edu",
+        "studentId": "L-1003",
+        "password": "password123"
+    },
+    {
+        "fullName": "med",
+        "email": "doctormed1234@gmail.com",
+        "studentId": "L-1005",
+        "password": "password123"
+    }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "code": "algorithmic-design-society",
+    "name": "Algorithmic Design Society",
+    "description": "Dedicated to the pursuit of great code and algorithmic puzzle solving.",
+    "icon": "code",
+    "color": "#2F5FE3",
+    "baseMemberCount": 142
+  },
+  {
+    "code": "campus-green-initiative",
+    "name": "Campus Green Initiative",
+    "description": "Leading the charge for a greener campus through sustainability and clean energy.",
+    "icon": "leaf",
+    "color": "#1F9254",
+    "baseMemberCount": 89
+  },
+  {
+    "code": "digital-arts-collective",
+    "name": "Digital Arts Collective",
+    "description": "A creative hub for digital illustration, 3D modeling, and animation enthusiasts.",
+    "icon": "palette",
+    "color": "#B5540A",
+    "baseMemberCount": 65
+  },
+  {
+    "code": "crossfit-university",
+    "name": "CrossFit University",
+    "description": "An enthusiast fitness club that helps students achieve their fitness goals for all skill levels.",
+    "icon": "fitness",
+    "color": "#D33A3A",
+    "baseMemberCount": 216
+  }
+]

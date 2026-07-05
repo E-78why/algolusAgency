@@ -1,0 +1,23 @@
+[
+  {
+    "name": "The Great Hall",
+    "rating": 4.5,
+    "description": "Buffet-style dining with daily rotating global menus.",
+    "hours": "MON-SUN: 7AM-9PM",
+    "open": true
+  },
+  {
+    "name": "Foundation Coffee",
+    "rating": 4.8,
+    "description": "Premium roasts and quality pastries near the library.",
+    "hours": "MON-SUN: 6AM-8PM",
+    "open": true
+  },
+  {
+    "name": "The Pavilion",
+    "rating": 4.3,
+    "description": "Outdoor seating with grill favorites and smoothies.",
+    "hours": "MON-SUN: 11AM-8PM",
+    "open": true
+  }
+]

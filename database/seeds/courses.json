@@ -1,0 +1,38 @@
+[
+  {
+    "code": "CS 350",
+    "title": "Software Engineering Principles",
+    "description": "In-depth study of methodologies for software development including agile, waterfall, and DevOps practices used in modern engineering teams.",
+    "credits": 4,
+    "instructor": "Dr. Sarah Jenkins",
+    "schedule": "Mon/Wed 2:00 PM",
+    "semester": "Fall 2024"
+  },
+  {
+    "code": "CS 410",
+    "title": "Artificial Intelligence",
+    "description": "Introduction to heuristic search, knowledge representation, and machine learning techniques used to build intelligent systems.",
+    "credits": 4,
+    "instructor": "Dr. Alan Turing",
+    "schedule": "Tue 10:00 AM",
+    "semester": "Fall 2024"
+  },
+  {
+    "code": "ART 101",
+    "title": "Introduction to Visual Design",
+    "description": "Exploring the foundations of visual language through composition, color theory, and typography for digital and print media.",
+    "credits": 3,
+    "instructor": "Prof. Elena Rossi",
+    "schedule": "Thu 11:30 AM",
+    "semester": "Fall 2024"
+  },
+  {
+    "code": "MATH 201",
+    "title": "Multivariable Calculus",
+    "description": "Calculus of several variables, partial derivatives, and multiple integrals with applications to physics and engineering.",
+    "credits": 4,
+    "instructor": "Dr. Robert Gauss",
+    "schedule": "Tue 10:00 AM",
+    "semester": "Fall 2024"
+  }
+]
