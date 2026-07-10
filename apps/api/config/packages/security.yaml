@@ -53,6 +53,12 @@ security:
         - { path: ^/api/facilities, roles: IS_AUTHENTICATED_FULLY }
         - { path: ^/api/dining_venues, roles: IS_AUTHENTICATED_FULLY }
         - { path: ^/api/campus_events, roles: IS_AUTHENTICATED_FULLY }
+        - { path: ^/api/financial-aid, roles: IS_AUTHENTICATED_FULLY }
+        - { path: ^/api/financial_aid_resource_links, roles: IS_AUTHENTICATED_FULLY }
+        - { path: ^/api/settings, roles: IS_AUTHENTICATED_FULLY }
+        - { path: ^/api/support_quick_links, roles: IS_AUTHENTICATED_FULLY }
+        - { path: ^/api/faq_entries, roles: IS_AUTHENTICATED_FULLY }
+        - { path: ^/api/advisor_availabilities, roles: IS_AUTHENTICATED_FULLY }
         - { path: ^/api, roles: PUBLIC_ACCESS }
 
 when@test:

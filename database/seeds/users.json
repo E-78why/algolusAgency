@@ -22,5 +22,35 @@
         "email": "doctormed1234@gmail.com",
         "studentId": "L-1005",
         "password": "password123"
+    },
+    {
+        "fullName": "Mohammed Bellatrach",
+        "email": "mohammedbellatrach21@gmail.com",
+        "studentId": "L-2003",
+        "password": "mohammed2003"
+    },
+    {
+        "fullName": "Verify Testington",
+        "email": "verify.user.1783360348744@lumina.edu",
+        "studentId": "L-1783360348744",
+        "password": "SuperSecret123"
+    },
+    {
+        "fullName": "Verify Testington",
+        "email": "verify.user.1783360394797@lumina.edu",
+        "studentId": "L-1783360394797",
+        "password": "SuperSecret123"
+    },
+    {
+        "fullName": "Finaid Tester",
+        "email": "fa.verify.1783689069368@lumina.edu",
+        "studentId": "L-FA-1783689070088",
+        "password": "SuperSecret123"
+    },
+    {
+        "fullName": "Settings Tester",
+        "email": "settings.verify.1783691355640@lumina.edu",
+        "studentId": "L-ST-1783691356625",
+        "password": "SuperSecret123"
     }
 ]

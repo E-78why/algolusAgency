@@ -1,0 +1,17 @@
+[
+    {
+        "icon": "password",
+        "title": "Reset Password",
+        "description": "Update your university credentials and security settings."
+    },
+    {
+        "icon": "courses",
+        "title": "Register Courses",
+        "description": "Step-by-step guide on enrollment and prerequisite checks."
+    },
+    {
+        "icon": "financialAid",
+        "title": "Financial Aid",
+        "description": "Help with FAFSA, scholarships, and payment plan management."
+    }
+]

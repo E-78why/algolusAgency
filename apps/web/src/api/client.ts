@@ -45,6 +45,24 @@ export async function apiPost<TResponse>(path: string, body: unknown, token?: st
   return response.json() as Promise<TResponse>;
 }
 
+export async function apiPatch<TResponse>(path: string, body: unknown, token?: string): Promise<TResponse> {
+  const response = await fetch(`${API_BASE_URL}${path}`, {
+    method: 'PATCH',
+    headers: {
+      'Content-Type': 'application/json',
+      Accept: 'application/json',
+      ...(token ? { Authorization: `Bearer ${token}` } : {}),
+    },
+    body: JSON.stringify(body),
+  });
+
+  if (!response.ok) {
+    return handleErrorResponse(response, Boolean(token));
+  }
+
+  return response.json() as Promise<TResponse>;
+}
+
 export async function apiGet<TResponse>(path: string, token?: string): Promise<TResponse> {
   const response = await fetch(`${API_BASE_URL}${path}`, {
     headers: {

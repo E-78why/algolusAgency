@@ -13,6 +13,7 @@ interface AuthState {
   user: AuthUser | null;
   sessionExpired: boolean;
   setSession: (token: string, user: AuthUser) => void;
+  updateProfile: (changes: Partial<Pick<AuthUser, 'fullName'>>) => void;
   logout: () => void;
   logoutDueToExpiredSession: () => void;
   clearSessionExpired: () => void;
@@ -25,6 +26,7 @@ export const useAuthStore = create<AuthState>()(
       user: null,
       sessionExpired: false,
       setSession: (token, user) => set({ token, user, sessionExpired: false }),
+      updateProfile: (changes) => set((state) => (state.user ? { user: { ...state.user, ...changes } } : state)),
       logout: () => set({ token: null, user: null }),
       logoutDueToExpiredSession: () => set({ token: null, user: null, sessionExpired: true }),
       clearSessionExpired: () => set({ sessionExpired: false }),
